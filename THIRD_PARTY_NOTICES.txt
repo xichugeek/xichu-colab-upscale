@@ -1,0 +1,15 @@
+xichu-colab-upscale v1.0.0 third-party notices
+
+Real-ESRGAN (Xintao Wang and contributors) — BSD-3-Clause.
+https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE
+RealESRGAN_x4plus.pth is downloaded at runtime from the upstream v0.1.0 release.
+https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.1.0
+
+Spandrel 0.4.2 (chaiNNer team) — MIT. Some upstream architecture implementations
+are under their respective licenses, as noted in the Spandrel repository.
+https://github.com/chaiNNer-org/spandrel
+
+XichuColab (XichuGeek) — MIT. Installed separately and used for runtime management.
+https://github.com/xichugeek/XichuColab
+
+These projects and model weights are not redistributed in this archive.
